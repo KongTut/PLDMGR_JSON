@@ -7,7 +7,7 @@ on:
       - "links.txt"
       - "generate.py"
       - ".github/workflows/generate.yml"
-    schedule:
+  schedule:
     - cron: "0 */2 * * *"
     
 permissions:
