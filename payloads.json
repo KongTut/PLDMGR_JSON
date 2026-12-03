@@ -18,16 +18,16 @@
     },
     {
       "name": "HSgod FPS Unlocker",
-      "filename": "GTAVI.UnlockFPS_v1.31.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.31/GTAVI.UnlockFPS_v1.31.elf",
+      "filename": "GTAVI.UnlockFPS_v1.32.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.31/GTAVI.UnlockFPS_v1.31.elf",
-      "description": "GTAVI Unlock FPS v1.31",
+      "source_direct": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
+      "description": "GTAVI Unlock FPS v1.32",
       "last_update": "2026-12-02",
-      "version": "v1.31",
+      "version": "v1.32",
       "category": "GTA VI",
       "asset_pattern": ".elf",
-      "checksum": "5a771198408482ae863b76b2440a0673925e991662926bcad86025c5c169e564",
+      "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992",
       "icon_key": "a201c343be50f68056b3d44b1b527f03bafd7cba59cd9477313c5cb490ae3fc8"
     }
   ]
