@@ -5,15 +5,15 @@
     {
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
       "source": "https://github.com/ZiZc3/VI-Patch/releases",
-      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
-      "description": "VI-Patch v1.9.4",
-      "last_update": "2026-12-04",
-      "version": "v1.9.4",
+      "source_direct": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "description": "VI-Patch v1.9.5",
+      "last_update": "2026-12-06",
+      "version": "v1.9.5",
       "category": "GTA VI",
       "asset_pattern": "vi-patch.elf",
-      "checksum": "a1f304f23f776e123e6ab5c24dbfc48d578c7fda5041dd7eba7886d222ca444a",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "icon_key": "153d9282d7ef475eae3a890c6049432afa230e96623603292ced34c06e7cf131"
     },
     {
