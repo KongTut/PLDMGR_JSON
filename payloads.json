@@ -18,16 +18,16 @@
     },
     {
       "name": "HSgod FPS Unlocker",
-      "filename": "ViceTuner_v2.4.1.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+      "filename": "ViceTuner_v2.4.2.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
-      "description": "ViceTuner v2.4.1",
-      "last_update": "2026-12-22",
-      "version": "v2.4.1",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+      "description": "ViceTuner v2.4.2",
+      "last_update": "2026-12-23",
+      "version": "v2.4.2",
       "category": "GTA VI",
       "asset_pattern": ".elf",
-      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
+      "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
       "icon_key": "a201c343be50f68056b3d44b1b527f03bafd7cba59cd9477313c5cb490ae3fc8"
     }
   ]
